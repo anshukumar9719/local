@@ -16,3 +16,9 @@
 1. input the number
 2. multiply the number
 3. print the number
+
+# DIFFERENCE TWO NUMBER
+
+1. input the number
+2. subtract two number
+3. print the final number
